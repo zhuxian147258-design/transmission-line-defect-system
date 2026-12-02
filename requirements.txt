@@ -1,0 +1,11 @@
+# 安装顺序建议：
+#   1) 先按显卡情况装 torch（CPU 版把 cu121 换成 cpu）
+#      pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+#   2) 再装下面这些
+
+ultralytics>=8.2.0
+PyQt5>=5.15.9
+opencv-python>=4.8.0
+numpy>=1.24.0
+pandas>=2.0.0
+openpyxl>=3.1.0
