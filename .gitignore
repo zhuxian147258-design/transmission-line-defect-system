@@ -5,7 +5,7 @@ venv/
 .idea/
 .vscode/
 
-# 归档时排除的数据 / 权重 / 媒体
+# 大文件不进仓库
 *.pt
 *.pth
 *.onnx
@@ -14,10 +14,6 @@ venv/
 *.npz
 *.npy
 *.h5
-*.csv
-*.xlsx
-*.png
-*.jpg
 *.mp4
 *.wav
 *.zip
